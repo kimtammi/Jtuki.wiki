@@ -9,7 +9,7 @@ SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset:
 * SQL Reporting Service | Käyttäjätunnus: SQL Reporting Service
 * SQL Agent | Käyttäjätunnus: SQL Agent
 * SQL Analysis Service | Käyttäjätunnus: SQL Analysis Service
-`Salasana kaikissa Q2werty`
+>`Salasana kaikissa Q2werty`
 
 ### SQL Server asenettiin paikkoihin:
 
