@@ -3,7 +3,7 @@ Järjestelmään lisättiin windows 2022-palvelin, johon asenettiin SQL Server s
 
 Named pipes otettiin käyttöön. Koneelle määritettiin kiinteä ip-osoite `192.168.192.55`. Palvelin käyttää tcp-oletusporttia `1433` ja palomuuriin lisättiin sisääntulevan liikenteen sääntö `SQL Server` joka sallii liikenteen kaikista lähiverkon `192.168.192.0/24`osoitteista.
 
-##SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset:
+## SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset:
 
 * SIS | Käyttäjätunnus: SIS
 * SQL Server Service | Käyttäjätunnus: SQL Server Service
