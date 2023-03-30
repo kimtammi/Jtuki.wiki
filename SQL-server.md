@@ -25,7 +25,8 @@ ja varmuuskopiot`...\MSSQL\backup ja ...OLAP\Backup`
 Asennustiedoston polku:
 `C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20230328_044509\ConfigurationFile.ini` 
 
-### Asetukset
+##Palvelimen uudelleen asennuikseen tarvittavat tiedot on alla:
+### Asetukset:
 Overall summary:
   Final result:                  Passed
   Exit code (Decimal):           0
