@@ -4,26 +4,27 @@ Järjestelmään lisättiin windows 2022-palvelin, johon asenettiin SQL Server s
 
 SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset:
 
-* SIS
-* SQL Server Service
-* SQL Reporting Service
-* SQL Agent
-* SQL Analysis Service
+* SIS | Käyttäjätunnus: SIS
+* SQL Server Service | Käyttäjätunnus: SQL Server Service
+* SQL Reporting Service | Käyttäjätunnus: SQL Reporting Service
+* SQL Agent | Käyttäjätunnus: SQL Agent
+* SQL Analysis Service | Käyttäjätunnus: SQL Analysis Service
+`Salasana kaikissa Q2werty`
 
-## SQL Server asenettiin paikkoihin:
+### SQL Server asenettiin paikkoihin:
 
 SQL Sever Database Engine
-`C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Data`
+`C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Data` | SQL Server datahakemisto 
 
 SQL Server Analysis Services
-`C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data`
+`C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data` | Analysis Server datatiedostot
 Transaktiolokit löytyvät vastaavasti `...\MSSQL\log ja ...Olab\log`
 ja varmuuskopiot`...\MSSQL\backup ja ...OLAP\Backup`
 
 Asennustiedoston polku:
 `C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20230328_044509\ConfigurationFile.ini` 
 
-## Asetukset
+### Asetukset
 Overall summary:
   Final result:                  Passed
   Exit code (Decimal):           0
