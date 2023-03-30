@@ -4,11 +4,11 @@ Järjestelmään lisättiin windows 2022-palvelin, johon asenettiin SQL Server s
 
 SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset:
 
-SIS
-SQL Server Service
-SQL Reporting Service
-SQL Agent
-SQL Analysis Service
+* SIS
+* SQL Server Service
+* SQL Reporting Service
+* SQL Agent
+* SQL Analysis Service
 
 ## SQL Server asenettiin paikkoihin:
 
