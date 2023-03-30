@@ -13,17 +13,17 @@ SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset:
 ## SQL Server asenettiin paikkoihin:
 
 SQL Sever Database Engine
-C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Data
+`C:\Program Files\Microsoft SQL Server\MSSQL15.MSSQLSERVER\MSSQL\Data`
 
 SQL Server Analysis Services
-C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data
-Transaktiolokit löytyvät vastaavasti ...\MSSQL\log ja ...Olab\log
-ja varmuuskopiot..\MSSQL\backup ja ...OLAP\Backup
+`C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data`
+Transaktiolokit löytyvät vastaavasti `...\MSSQL\log ja ...Olab\log`
+ja varmuuskopiot`...\MSSQL\backup ja ...OLAP\Backup`
 
 Asennustiedoston polku:
-C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20230328_044509\ConfigurationFile.ini
+`C:\Program Files\Microsoft SQL Server\150\Setup Bootstrap\Log\20230328_044509\ConfigurationFile.ini` 
 
-### Asetukset
+## Asetukset
 Overall summary:
   Final result:                  Passed
   Exit code (Decimal):           0
